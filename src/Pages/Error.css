@@ -1,0 +1,97 @@
+/* ===== FULL SCREEN BACKGROUND ===== */
+
+.netflix-error {
+  position: relative;
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1524985069026-dd778a71c7b4") 
+              no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(0,0,0,100));
+}
+
+/* ===== CONTENT ===== */
+
+.error-content {
+  position: relative;
+  text-align: left;
+  max-width: 600px;
+  padding: 40px;
+}
+
+.error-content h1 {
+  font-size: 120px;
+  font-weight: bold;
+  color: #e50914;
+  margin: 0;
+}
+
+.divider {
+  width: 4px;
+  height: 100px;
+  background: #e50914;
+  margin: 20px 0;
+}
+
+.error-content h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.error-content p {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Button */
+.error-btn {
+  padding: 12px 30px;
+  background: #e50914;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.error-btn:hover {
+  background: #ff1e2d;
+  transform: scale(1.05);
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+  .error-content {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .error-content h1 {
+    font-size: 80px;
+  }
+
+  .divider {
+    margin: 15px auto;
+  }
+
+  .error-content h2 {
+    font-size: 26px;
+  }
+
+  .error-content p {
+    font-size: 16px;
+  }
+}

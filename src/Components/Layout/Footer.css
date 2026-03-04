@@ -1,0 +1,39 @@
+/* =========================
+   FOOTER - NETFLIX STYLE
+========================= */
+
+.footer {
+  background: #111;
+  color: #aaa;
+  padding: 40px 5%;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 60px;
+}
+
+.footer h3 {
+  color: #e50914;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+
+  .footer {
+    padding: 30px 20px;
+  }
+
+  .footer h3 {
+    font-size: 18px;
+  }
+
+  .footer p {
+    font-size: 13px;
+  }
+}

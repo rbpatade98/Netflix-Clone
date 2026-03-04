@@ -1,0 +1,126 @@
+/* Movie.css */
+
+/* Page wrapper */
+.page {
+  background-color: #141414; /* Netflix dark background */
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Movie container: flex row, horizontal scroll on small screens */
+.movie-container {
+  display: flex;
+  flex-wrap: wrap;       /* Wrap on small screens */
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Scrollable horizontal section (if needed) */
+.movie-container.scroll-x {
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for Chrome, Edge, Safari */
+.movie-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+.movie-container {
+  scrollbar-width: none;
+}
+
+/* Loading state */
+.loading {
+  font-size: 1.5rem;
+  color: #e50914; /* Netflix red */
+  text-align: center;
+  margin-top: 100px;
+  animation: pulse 1s infinite;
+}
+
+/* Pulse animation for loader */
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+/* Movie section title */
+.page h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Movie description */
+.page p {
+  font-size: 1rem;
+  color: #bbb;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 1024px) {
+  .movie-container {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .movie-container {
+    flex-direction: column; /* stack vertically on smaller screens */
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .page h1 {
+    font-size: 1.5rem;
+  }
+
+  .page p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Full page center */
+.movie-page {
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  min-height: 100vh;         /* full screen height */
+  background-color: #111;    /* optional dark bg */
+}
+
+/* Card design */
+.movie-card {
+  width: 300px;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.movie-card h2 {
+  margin-top: 15px;
+  color: white;
+}
+
+.movie-card p {
+  color: #bbb;
+}

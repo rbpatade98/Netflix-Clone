@@ -1,0 +1,128 @@
+/* ===============================
+   Contact Page
+================================ */
+.contact-page {
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: #fff;
+  padding: 60px 20px;
+}
+
+/* ===============================
+   Container
+================================ */
+.contact-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.contact-container h1 {
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+}
+
+.contact-container > p {
+  color: #aaa;
+  margin-bottom: 60px;
+  font-size: 1.1rem;
+}
+
+/* ===============================
+   Main Layout
+================================ */
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  align-items: stretch;
+}
+
+/* ===============================
+   Left Info Card
+================================ */
+.contact-info {
+  flex: 1;
+  background: #161616;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-info h3 {
+  color: #e50914;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.contact-info p {
+  color: #ccc;
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+/* ===============================
+   Form Card
+================================ */
+.contact-form {
+  flex: 1;
+  background: #161616;
+  padding: 40px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: #222;
+  color: white;
+  font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #e50914;
+}
+
+/* Button */
+.contact-form button {
+  padding: 15px;
+  border-radius: 8px;
+  border: none;
+  background: #e50914;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #b00610;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   Responsive
+================================ */
+@media (max-width: 900px) {
+  .contact-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .contact-info,
+  .contact-form {
+    width: 100%;
+  }
+}
